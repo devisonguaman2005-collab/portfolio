@@ -1,5 +1,7 @@
 import foto from './assets/yo.webp'
 import Certificados from './components/Certificados.jsx'
+import Correo from './components/Correo.jsx'
+import Logo from './components/Logo.jsx'
 import { certificados } from './data/certificados.js'
 import {
   perfil,
@@ -22,9 +24,9 @@ export default function App() {
       <header className="barra">
         <nav className="contenedor" aria-label="Principal">
           <a href="#proyectos">Proyectos</a>
-          <a href="#tecnologias">Tecnologías</a>
-          <a href="#trayectoria">Trayectoria</a>
           {verCertificados && <a href="#certificados">Certificados</a>}
+          <a href="#trayectoria">Trayectoria</a>
+          <a href="#tecnologias">Tecnologías</a>
           <a href="#contacto">Contacto</a>
         </nav>
       </header>
@@ -36,7 +38,7 @@ export default function App() {
             <p className="rol">{perfil.rol}</p>
             <div className="acciones">
               <a className="boton" href={perfil.cv} download>Descargar CV</a>
-              <a className="boton boton-borde" href={`mailto:${perfil.correo}`}>Escribirme</a>
+              <a className="boton boton-borde" href="#contacto">Escribirme</a>
             </div>
           </div>
           <img
@@ -72,46 +74,54 @@ export default function App() {
           </ul>
         </section>
 
-        <section id="tecnologias" className="franja">
-          <div className="seccion contenedor">
-            <h2>Tecnologías</h2>
-            <dl className="areas">
-              {tecnologias.map((t) => (
-                <div key={t.area}>
-                  <dt>{t.area}</dt>
-                  {t.lista.map((n) => <dd key={n}>{n}</dd>)}
-                </div>
-              ))}
-            </dl>
-          </div>
-        </section>
+        {verCertificados && <Certificados />}
 
         <section id="trayectoria" className="seccion contenedor">
           <h2>Trayectoria</h2>
-          <ol className="linea">
-            {trayectoria.map((t) => (
-              <li key={t.titulo}>
-                <p className="suave">{t.fecha}</p>
-                <div>
-                  <h3>{t.titulo}</h3>
-                  <p className="suave">{t.lugar}</p>
-                  {t.detalle && <p>{t.detalle}</p>}
-                </div>
-              </li>
-            ))}
-          </ol>
+          {trayectoria.map(({ grupo, lista }) => (
+            <div key={grupo} className="grupo">
+              <h3>{grupo}</h3>
+              <ol className="linea">
+                {lista.map((t) => (
+                  <li key={t.titulo}>
+                    <p className="suave">{t.fecha}</p>
+                    <div>
+                      <h4>{t.titulo}</h4>
+                      <p className="suave">{t.lugar}</p>
+                      {t.detalle && <p>{t.detalle}</p>}
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))}
         </section>
 
-        {verCertificados && <Certificados />}
+        <section id="tecnologias" className="seccion contenedor">
+          <h2>Tecnologías</h2>
+          <dl className="areas">
+            {tecnologias.map((t) => (
+              <div key={t.area}>
+                <dt>{t.area}</dt>
+                {t.lista.map((n) => <dd key={n}>{n}</dd>)}
+              </div>
+            ))}
+          </dl>
+        </section>
       </main>
 
       <footer id="contacto" className="pie">
         <div className="contenedor">
           <h2>Contacto</h2>
-          <a className="correo" href={`mailto:${perfil.correo}`}>{perfil.correo}</a>
+          <Correo correo={perfil.correo} />
           <ul>
             {redes.map((r) => (
-              <li key={r.nombre}><a href={r.url} {...externo}>{r.nombre}</a></li>
+              <li key={r.nombre}>
+                <a href={r.url} {...externo}>
+                  <Logo nombre={r.nombre} />
+                  {r.nombre}
+                </a>
+              </li>
             ))}
           </ul>
           <p>{perfil.ubicacion}</p>

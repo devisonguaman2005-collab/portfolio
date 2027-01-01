@@ -9,7 +9,7 @@ export const perfil = {
     'Fuera del código entreno artes marciales mixtas, juego videojuegos y escucho música.',
   ],
   correo: 'devisonguaman2005@gmail.com',
-  cv: '/CV_Elkin_Guaman.pdf',
+  cv: '/Hoja_de_vida_Elkin_Guaman.pdf',
 }
 
 export const redes = [
@@ -75,20 +75,54 @@ export const tecnologias = [
 
 export const trayectoria = [
   {
-    fecha: 'Octubre 2022 a septiembre 2025',
-    titulo: 'Tecnología en Desarrollo de Software',
-    lugar: 'Pontificia Universidad Católica del Ecuador',
+    grupo: 'Experiencia',
+    lista: [
+      {
+        fecha: 'Julio 2025 a la actualidad',
+        titulo: 'Desarrollador de software independiente',
+        lugar: 'Freelance',
+        detalle:
+          'Desarrollo sitios, aplicaciones web y sistemas de gestión a medida, desde el levantamiento de requerimientos hasta el despliegue. También automatizo procesos y reparo computadoras y otros dispositivos electrónicos.',
+      },
+      {
+        fecha: 'Septiembre 2024 a febrero 2025',
+        titulo: 'Pasantía en el área LTIC',
+        lugar: 'Pontificia Universidad Católica del Ecuador',
+        detalle:
+          'Soporte técnico de software y hardware en todos los salones del área, con diagnóstico y resolución de incidencias.',
+      },
+      {
+        fecha: 'Mayo a agosto 2024',
+        titulo: 'Voluntariado en alfabetización digital',
+        lugar: 'Pontificia Universidad Católica del Ecuador',
+        detalle:
+          'Diseñé y ejecuté un taller para actores productivos de la parroquia de Calderón.',
+      },
+    ],
   },
   {
-    fecha: 'Septiembre 2024 a febrero 2025',
-    titulo: 'Pasantía en soporte técnico, LTIC',
-    lugar: 'Pontificia Universidad Católica del Ecuador',
-    detalle: 'Servicio técnico de software y hardware en los salones del área.',
-  },
-  {
-    fecha: 'Mayo a agosto 2024',
-    titulo: 'Voluntariado en alfabetización digital',
-    lugar: 'Pontificia Universidad Católica del Ecuador',
-    detalle: 'Taller para actores productivos de la parroquia de Calderón.',
+    grupo: 'Formación',
+    lista: [
+      {
+        fecha: 'Agosto 2026, en curso',
+        titulo: 'Ingeniería en Sistemas de la Información',
+        lugar: 'Universidad Internacional del Ecuador',
+      },
+      {
+        fecha: 'Octubre 2023 a diciembre 2025',
+        titulo: 'Tecnólogo Superior en Desarrollo de Software',
+        lugar: 'Pontificia Universidad Católica del Ecuador',
+      },
+      {
+        fecha: 'Junio a septiembre 2026',
+        titulo: 'Técnico en Reparación de Dispositivos Electrónicos',
+        lugar: 'IMEIT CAP',
+      },
+      {
+        fecha: 'Septiembre 2020 a septiembre 2023',
+        titulo: 'Bachiller General Unificado',
+        lugar: 'Unidad Educativa “Manuela Cañizares”',
+      },
+    ],
   },
 ]

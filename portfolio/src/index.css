@@ -3,7 +3,7 @@
   Armonía complementaria: morado frente a amarillo, su opuesto en el
   círculo cromático. Reparto 60-30-10:
     60 %  neutros claros, teñidos del mismo morado
-    30 %  morado: portada, franja de tecnologías y pie
+    30 %  morado: portada, franja de certificados y pie
     10 %  amarillo: solo la acción principal y acentos pequeños
 */
 :root {
@@ -37,17 +37,17 @@ html { scroll-padding-top: 4rem; -webkit-text-size-adjust: 100%; }
 
 body { margin: 0; min-width: 300px; }
 
-h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+h1, h2, h3, h4, p, ul, ol, dl, dd { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 
-h1, h2, h3 { line-height: 1.12; text-wrap: balance; }
+h1, h2, h3, h4 { line-height: 1.12; text-wrap: balance; }
 h2 { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem); font-weight: 700; font-stretch: 115%; letter-spacing: -0.015em; }
-h3 { font-size: 1.25rem; font-weight: 650; }
+h3, h4 { font-size: 1.25rem; font-weight: 650; }
 
 :focus-visible { outline: 3px solid var(--morado); outline-offset: 3px; border-radius: 2px; }
-.barra :focus-visible, .portada :focus-visible, .pie :focus-visible { outline-color: var(--amarillo); }
+.barra :focus-visible, .portada :focus-visible, .franja :focus-visible, .pie :focus-visible { outline-color: var(--amarillo); }
 
 .contenedor { width: min(70rem, 100% - 3rem); margin-inline: auto; }
 .seccion { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
@@ -75,7 +75,7 @@ h3 { font-size: 1.25rem; font-weight: 650; }
 .portada-foto { width: 100%; height: 26rem; object-fit: cover; object-position: 50% 28%; }
 
 .acciones { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 2.25rem; }
-.boton { padding: .8rem 1.4rem; border: 2px solid var(--amarillo); border-radius: 4px; background: var(--amarillo); color: var(--morado-oscuro); font-weight: 650; text-decoration: none; }
+.boton { font-family: inherit; font-size: inherit; line-height: inherit; cursor: pointer; padding: .8rem 1.4rem; border: 2px solid var(--amarillo); border-radius: 4px; background: var(--amarillo); color: var(--morado-oscuro); font-weight: 650; text-decoration: none; }
 .boton:hover { background: var(--amarillo-claro); border-color: var(--amarillo-claro); }
 .boton-borde { background: transparent; border-color: #a48fcb; color: var(--blanco); }
 .boton-borde:hover { background: var(--morado-oscuro); border-color: var(--blanco); }
@@ -97,38 +97,41 @@ h3 { font-size: 1.25rem; font-weight: 650; }
   .tarjeta:hover { background: var(--morado-claro); border-color: #a48fcb; }
 }
 
-/* Filas de certificados */
+/* Certificados: franja morada que marca la mitad de la página */
+.franja { background: var(--morado); color: var(--blanco); }
+.franja .suave { color: var(--sobre-morado); }
+.franja { --linea: #7a5bb0; }
 .filas { border-block: 1px solid var(--linea); }
 .fila { display: grid; gap: .6rem; padding-block: 1.6rem; }
 .fila + .fila { border-top: 1px solid var(--linea); }
 .fila h3 + p { margin-top: .35rem; }
 .acciones-fila { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .5rem; }
 .acciones-fila .boton { padding: .6rem 1.1rem; font-size: 1rem; }
-.boton-morado { background: var(--morado); border-color: var(--morado); color: var(--blanco); }
-.boton-morado:hover { background: var(--morado-oscuro); border-color: var(--morado-oscuro); }
-.boton-linea { background: transparent; border-color: var(--morado); color: var(--morado); }
-.boton-linea:hover { background: var(--morado-claro); border-color: var(--morado); }
 
 /* Tecnologías */
-.franja { background: var(--morado); color: var(--blanco); }
 .areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(8.25rem, 100%), 1fr)); gap: 2.25rem 1.75rem; }
 .areas dt { margin-bottom: .75rem; padding-bottom: .75rem; border-bottom: 2px solid var(--amarillo); font-weight: 650; }
-.areas dd { padding-block: .2rem; font-size: 1.15rem; color: var(--sobre-morado); }
+.areas dd { padding-block: .2rem; font-size: 1.15rem; }
 
 /* Trayectoria */
+.grupo + .grupo { margin-top: 3rem; }
+.grupo > h3 { padding-bottom: .9rem; border-bottom: 2px solid var(--amarillo); font-size: 1.45rem; color: var(--morado); }
+.linea li:first-child { border-top: 0; }
 .linea li { display: grid; gap: .4rem; padding-block: 1.5rem; border-top: 1px solid var(--linea); }
 .linea div p:last-child:not(.suave) { max-width: 58ch; margin-top: .5rem; }
 
-/* Certificados */
-#certificados { padding-top: 0; }
 .aviso { padding: 1.75rem; border: 2px dashed #a48fcb; }
 .aviso p { max-width: 62ch; margin-top: .5rem; }
 
 /* Contacto */
 .pie { padding-block: clamp(3rem, 7vw, 5rem); background: var(--morado-oscuro); color: var(--sobre-morado); }
 .pie h2 { color: var(--blanco); }
-.correo { display: inline-block; margin-block: 1.25rem 1.75rem; font-size: clamp(1.05rem, .7rem + 1.7vw, 1.75rem); font-weight: 600; color: var(--amarillo); text-underline-offset: .25em; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+.bloque-correo { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.5rem; margin-block: 1.25rem 1.75rem; }
+.bloque-correo .boton { padding: .5rem 1rem; font-size: 1rem; }
+.correo { font-size: clamp(1.05rem, .7rem + 1.7vw, 1.75rem); font-weight: 600; color: var(--amarillo); text-underline-offset: .25em; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
 .pie ul { display: flex; flex-wrap: wrap; gap: .75rem 1.75rem; margin-bottom: 1.75rem; }
+.pie li a { display: inline-flex; align-items: center; gap: .6rem; padding-block: .5rem; font-weight: 500; text-decoration: none; }
+.logo { width: 1.5rem; height: 1.5rem; }
 .pie li a:hover { color: var(--amarillo); }
 
 @media (min-width: 52rem) {

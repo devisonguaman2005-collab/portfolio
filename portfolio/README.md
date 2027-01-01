@@ -13,7 +13,7 @@ npm run build    # generar la versión final en dist/
 - `src/data/certificados.js`: tus certificados.
 - `src/data/contenido.js`: textos, proyectos, tecnologías, trayectoria y redes.
 - `src/index.css`: los colores están al inicio del archivo.
-- `public/CV_Elkin_Guaman.pdf`: reemplázalo con el mismo nombre para actualizar el CV.
+- `public/Hoja_de_vida_Elkin_Guaman.pdf`: reemplázalo con el mismo nombre para actualizar el CV.
 
 ## Agregar un certificado
 
