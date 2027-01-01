@@ -146,4 +146,4 @@ h3, h4 { font-size: 1.25rem; font-weight: 650; }
 }
 
 @media (min-width: 40rem) { .tarjetas { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 68rem) { .tarjetas { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 60rem) { .tarjetas { grid-template-columns: repeat(3, 1fr); } }

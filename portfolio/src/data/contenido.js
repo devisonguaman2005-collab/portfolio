@@ -28,6 +28,20 @@ export const proyectos = [
     url: 'https://github.com/Esttven/Cami-Bordados',
   },
   {
+    titulo: 'Esquiva al Dragón',
+    descripcion:
+      'Juego para dos jugadores que esquivan los ataques de un dragón en la misma arena, en una sola computadora o en red local (LAN).',
+    detalle: 'Python y Pygame, en equipo de tres',
+    url: 'https://github.com/devisonguaman2005-collab/ProyectoIntegradorUide',
+  },
+  {
+    titulo: 'Portafolio web',
+    descripcion:
+      'Este mismo sitio. Carga rápido, se adapta a celular y computadora, y reúne mis proyectos y certificados.',
+    detalle: 'React y Vite',
+    url: 'https://github.com/devisonguaman2005-collab/Portfolio',
+  },
+  {
     titulo: 'Tareas y gastos compartidos',
     descripcion:
       'API REST para una app con la que roomies o parejas organizan sus tareas y gastos. El cliente móvil se hizo en Android Studio.',
