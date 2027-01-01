@@ -3,8 +3,6 @@ import Certificados from './components/Certificados.jsx'
 import { certificados } from './data/certificados.js'
 import {
   perfil,
-  practicas,
-  proyectoPrincipal,
   proyectos,
   redes,
   tecnologias,
@@ -60,42 +58,18 @@ export default function App() {
 
         <section id="proyectos" className="seccion contenedor">
           <h2>Proyectos</h2>
-
-          <article className="principal">
-            <div>
-              <h3>{proyectoPrincipal.titulo}</h3>
-              <p className="tipo">{proyectoPrincipal.tipo}</p>
-              <p>{proyectoPrincipal.descripcion}</p>
-              <a className="enlace" href={proyectoPrincipal.url} {...externo}>
-                Ver el código de Cami-Bordados
-              </a>
-            </div>
-            <ul className="modulos" aria-label="Módulos del sistema">
-              {proyectoPrincipal.modulos.map((m) => <li key={m}>{m}</li>)}
-            </ul>
-          </article>
-
-          <ul className="filas">
+          <ul className="tarjetas">
             {proyectos.map((p) => (
-              <li key={p.url} className="fila">
-                <div>
-                  <h3>{p.titulo}</h3>
-                  <p>{p.descripcion}</p>
-                </div>
-                <p className="suave">{p.tecnologias}</p>
+              <li key={p.url} className="tarjeta">
+                <h3>{p.titulo}</h3>
+                <p>{p.descripcion}</p>
+                <p className="suave">{p.detalle}</p>
                 <a className="enlace" href={p.url} {...externo} aria-label={`Ver código: ${p.titulo}`}>
                   Ver código
                 </a>
               </li>
             ))}
           </ul>
-
-          <p className="practicas">
-            <span>También publiqué mis prácticas de clase:</span>
-            {practicas.map((p) => (
-              <a key={p.url} className="enlace" href={p.url} {...externo}>{p.titulo}</a>
-            ))}
-          </p>
         </section>
 
         <section id="tecnologias" className="franja">

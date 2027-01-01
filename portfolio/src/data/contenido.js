@@ -14,46 +14,56 @@ export const perfil = {
 
 export const redes = [
   { nombre: 'LinkedIn', url: 'https://www.linkedin.com/in/elkin-guam%C3%A1n-cede%C3%B1o-1795382a1/' },
-  { nombre: 'GitHub', url: 'https://github.com/Elkin8' },
-  { nombre: 'WhatsApp', url: 'https://wa.me/593997661687' },
+  { nombre: 'GitHub', url: 'https://github.com/devisonguaman2005-collab' },
+  { nombre: 'WhatsApp', url: 'https://wa.me/593991145486' },
   { nombre: 'Instagram', url: 'https://www.instagram.com/elkin.hub/' },
 ]
 
-export const proyectoPrincipal = {
-  titulo: 'Cami-Bordados',
-  tipo: 'Proyecto de tesis, en equipo de tres',
-  descripcion:
-    'Sistema de gestión completo para la empresa Cami-Bordados. Reúne en un solo lugar las ventas, el inventario, los clientes y el personal.',
-  modulos: ['Ventas', 'Inventario', 'Clientes', 'Personal'],
-  url: 'https://github.com/Esttven/Cami-Bordados',
-}
-
 export const proyectos = [
+  {
+    titulo: 'Cami-Bordados',
+    descripcion:
+      'Sistema de gestión para la empresa Cami-Bordados: ventas, inventario, clientes y personal en un solo lugar.',
+    detalle: 'Tesis, en equipo de tres',
+    url: 'https://github.com/Esttven/Cami-Bordados',
+  },
   {
     titulo: 'Tareas y gastos compartidos',
     descripcion:
       'API REST para una app con la que roomies o parejas organizan sus tareas y gastos. El cliente móvil se hizo en Android Studio.',
-    tecnologias: 'Django REST Framework',
+    detalle: 'Django REST Framework',
     url: 'https://github.com/Elkin8/proyecto_integrador',
   },
   {
     titulo: 'Retos ambientales',
     descripcion: 'Web que promueve retos ambientales y da recompensas a los ganadores.',
-    tecnologias: 'Aplicación web',
+    detalle: 'Proyecto integrador',
     url: 'https://github.com/Elkin8/ProyectoIntegrador',
   },
   {
     titulo: 'App móvil con Ionic',
     descripcion: 'Aplicación construida como examen de la materia de desarrollo móvil.',
-    tecnologias: 'Ionic, React',
+    detalle: 'Ionic, React',
     url: 'https://github.com/Elkin8/examen',
   },
-]
-
-export const practicas = [
-  { titulo: 'Ejercicios de desarrollo web', url: 'https://github.com/Elkin8/web-development-projects' },
-  { titulo: 'Examen de CSS', url: 'https://github.com/Elkin8/Examen-primer-parcial' },
-  { titulo: 'Sitio de práctica', url: 'https://github.com/Elkin8/web-development' },
+  {
+    titulo: 'Ejercicios de desarrollo web',
+    descripcion: 'Ejercicios resueltos en clase para practicar desarrollo web.',
+    detalle: 'Práctica de clase',
+    url: 'https://github.com/Elkin8/web-development-projects',
+  },
+  {
+    titulo: 'Examen de CSS',
+    descripcion: 'Examen corto de desarrollo web, centrado en maquetar con CSS.',
+    detalle: 'Práctica de clase',
+    url: 'https://github.com/Elkin8/Examen-primer-parcial',
+  },
+  {
+    titulo: 'Sitio de práctica',
+    descripcion: 'Sitio pequeño hecho en clase como ejercicio rápido.',
+    detalle: 'Práctica de clase',
+    url: 'https://github.com/Elkin8/web-development',
+  },
 ]
 
 export const tecnologias = [

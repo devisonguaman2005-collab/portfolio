@@ -7,21 +7,35 @@ export default function Certificados() {
       {certificados.length > 0 ? (
         <ul className="filas">
           {certificados.map((c) => (
-            <li key={c.url + c.titulo} className="fila">
+            <li key={c.titulo} className="fila">
               <div>
                 <h3>{c.titulo}</h3>
                 <p className="suave">{c.emisor}</p>
               </div>
               <p className="suave">{c.fecha}</p>
-              <a
-                className="enlace"
-                href={c.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Ver certificado: ${c.titulo}`}
-              >
-                Ver certificado
-              </a>
+              <div className="acciones-fila">
+                {c.url && (
+                  <a
+                    className="boton boton-morado"
+                    href={c.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Ir al certificado ${c.titulo}`}
+                  >
+                    Ir al certificado
+                  </a>
+                )}
+                {c.archivo && (
+                  <a
+                    className="boton boton-linea"
+                    href={c.archivo}
+                    download
+                    aria-label={`Descargar certificado ${c.titulo}`}
+                  >
+                    Descargar certificado
+                  </a>
+                )}
+              </div>
             </li>
           ))}
         </ul>

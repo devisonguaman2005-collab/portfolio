@@ -1,22 +1,23 @@
 /*
   COLOR
-  Armonía complementaria: petróleo (190°) frente a ámbar (39°), el tono
-  cálido que ya trae la pared de la foto. Reparto 60-30-10:
-    60 %  neutros fríos, teñidos del mismo petróleo
-    30 %  petróleo: portada, franja de tecnologías y pie
-    10 %  ámbar: solo la acción principal y acentos pequeños
+  Armonía complementaria: morado frente a amarillo, su opuesto en el
+  círculo cromático. Reparto 60-30-10:
+    60 %  neutros claros, teñidos del mismo morado
+    30 %  morado: portada, franja de tecnologías y pie
+    10 %  amarillo: solo la acción principal y acentos pequeños
 */
 :root {
-  --petroleo: #0b4a57;
-  --petroleo-oscuro: #07343e;
-  --ambar: #f6b94a;
-  --ambar-claro: #ffcd74;
-  --niebla: #eef4f5;
+  --morado: #4c2a85;
+  --morado-oscuro: #2c1654;
+  --morado-claro: #ece5f8;
+  --amarillo: #f7cb45;
+  --amarillo-claro: #ffdc75;
+  --niebla: #f6f4fb;
   --blanco: #ffffff;
-  --tinta: #12292f;
-  --tinta-suave: #4a6269;
-  --linea: #c9d8db;
-  --sobre-petroleo: #d3e4e7;
+  --tinta: #211830;
+  --tinta-suave: #5d5270;
+  --linea: #d8d0e6;
+  --sobre-morado: #e0d6f2;
 
   color-scheme: light;
   font-family: 'Archivo Variable', 'Segoe UI', Arial, sans-serif;
@@ -45,65 +46,74 @@ h1, h2, h3 { line-height: 1.12; text-wrap: balance; }
 h2 { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem); font-weight: 700; font-stretch: 115%; letter-spacing: -0.015em; }
 h3 { font-size: 1.25rem; font-weight: 650; }
 
-:focus-visible { outline: 3px solid var(--petroleo); outline-offset: 3px; border-radius: 2px; }
-.barra :focus-visible, .portada :focus-visible, .pie :focus-visible { outline-color: var(--ambar); }
+:focus-visible { outline: 3px solid var(--morado); outline-offset: 3px; border-radius: 2px; }
+.barra :focus-visible, .portada :focus-visible, .pie :focus-visible { outline-color: var(--amarillo); }
 
 .contenedor { width: min(70rem, 100% - 3rem); margin-inline: auto; }
 .seccion { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .seccion > h2 { margin-bottom: 2.25rem; }
 .suave { color: var(--tinta-suave); }
 
-.saltar { position: absolute; left: 1rem; top: -4rem; z-index: 3; padding: .6rem 1rem; background: var(--ambar); color: var(--petroleo-oscuro); }
+.saltar { position: absolute; left: 1rem; top: -4rem; z-index: 3; padding: .6rem 1rem; background: var(--amarillo); color: var(--morado-oscuro); }
 .saltar:focus { top: .5rem; }
 
-.enlace { font-weight: 600; color: var(--petroleo); text-decoration: underline; text-decoration-color: var(--ambar); text-decoration-thickness: 2px; text-underline-offset: .3em; }
-.enlace:hover { text-decoration-color: var(--petroleo); }
+.enlace { font-weight: 600; color: var(--morado); text-decoration: underline; text-decoration-color: var(--amarillo); text-decoration-thickness: 2px; text-underline-offset: .3em; }
+.enlace:hover { text-decoration-color: var(--morado); }
 
 /* Navegación */
-.barra { background: var(--petroleo-oscuro); color: var(--blanco); }
+.barra { background: var(--morado-oscuro); color: var(--blanco); }
 .barra nav { display: flex; flex-wrap: wrap; gap: 0 clamp(1.25rem, 3vw, 2.25rem); padding-block: .3rem; }
 .barra a { padding-block: .5rem; font-size: 1rem; font-weight: 500; text-decoration: none; }
-.barra a:hover { color: var(--ambar); }
+.barra a:hover { color: var(--amarillo); }
 .barra :focus-visible { outline-offset: -3px; }
 
 /* Portada */
-.portada { display: grid; background: var(--petroleo); color: var(--blanco); }
+.portada { display: grid; background: var(--morado); color: var(--blanco); }
 .portada-texto { padding: 3rem 1.5rem; }
 .portada h1 { font-size: clamp(3rem, 1.2rem + 7.6vw, 7rem); font-weight: 750; font-stretch: 125%; line-height: .95; letter-spacing: -0.035em; }
-.rol { max-width: 32ch; margin-top: 1.75rem; font-size: clamp(1.2rem, 1rem + .8vw, 1.55rem); line-height: 1.4; color: var(--sobre-petroleo); }
+.rol { max-width: 32ch; margin-top: 1.75rem; font-size: clamp(1.2rem, 1rem + .8vw, 1.55rem); line-height: 1.4; color: var(--sobre-morado); }
 .portada-foto { width: 100%; height: 26rem; object-fit: cover; object-position: 50% 28%; }
 
 .acciones { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 2.25rem; }
-.boton { padding: .8rem 1.4rem; border: 2px solid var(--ambar); border-radius: 4px; background: var(--ambar); color: var(--petroleo-oscuro); font-weight: 650; text-decoration: none; }
-.boton:hover { background: var(--ambar-claro); border-color: var(--ambar-claro); }
-.boton-borde { background: transparent; border-color: #7fa6ae; color: var(--blanco); }
-.boton-borde:hover { background: var(--petroleo-oscuro); border-color: var(--blanco); }
+.boton { padding: .8rem 1.4rem; border: 2px solid var(--amarillo); border-radius: 4px; background: var(--amarillo); color: var(--morado-oscuro); font-weight: 650; text-decoration: none; }
+.boton:hover { background: var(--amarillo-claro); border-color: var(--amarillo-claro); }
+.boton-borde { background: transparent; border-color: #a48fcb; color: var(--blanco); }
+.boton-borde:hover { background: var(--morado-oscuro); border-color: var(--blanco); }
 
 /* Sobre mí */
 .sobre-mi p { max-width: 62ch; font-size: 1.2rem; }
 .sobre-mi p + p { margin-top: 1rem; }
 
-/* Proyectos */
-.principal { display: grid; gap: 2rem; padding: clamp(1.5rem, 4vw, 3rem); background: var(--blanco); border-top: 6px solid var(--ambar); }
-.principal h3 { font-size: clamp(1.75rem, 1.2rem + 2.4vw, 3rem); font-weight: 700; font-stretch: 120%; letter-spacing: -0.025em; }
-.principal .tipo { margin-top: .5rem; color: var(--tinta-suave); }
-.principal .tipo + p { max-width: 52ch; margin-block: 1.25rem 1.5rem; }
-.modulos { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; align-self: center; }
-.modulos li { padding: 1.4rem 1rem; background: var(--petroleo); color: var(--blanco); font-weight: 600; }
+/* Proyectos: toda la tarjeta es clicable gracias a .enlace::after */
+.tarjetas { display: grid; gap: 1.25rem; }
+.tarjeta { position: relative; display: flex; flex-direction: column; gap: .75rem; padding: 1.5rem; background: var(--blanco); border: 1px solid var(--linea); border-radius: 8px; transition: background-color .18s ease, border-color .18s ease; }
+.tarjeta .suave { margin-top: auto; padding-top: .5rem; font-size: 1rem; }
+.tarjeta .enlace { align-self: flex-start; }
+.tarjeta .enlace::after { content: ''; position: absolute; inset: 0; border-radius: 8px; }
+.tarjeta .enlace:focus-visible { outline: none; }
+.tarjeta:has(:focus-visible) { outline: 3px solid var(--morado); outline-offset: 3px; }
+.tarjeta:active { background: var(--morado-claro); }
+@media (hover: hover) {
+  .tarjeta:hover { background: var(--morado-claro); border-color: #a48fcb; }
+}
 
-.filas { border-bottom: 1px solid var(--linea); }
-.fila { display: grid; gap: .5rem; padding-block: 1.6rem; }
+/* Filas de certificados */
+.filas { border-block: 1px solid var(--linea); }
+.fila { display: grid; gap: .6rem; padding-block: 1.6rem; }
 .fila + .fila { border-top: 1px solid var(--linea); }
-.fila h3 + p { max-width: 56ch; margin-top: .35rem; }
-.fila .enlace { justify-self: start; }
-.principal + .filas { margin-top: 1rem; }
-.practicas { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 1.75rem; }
+.fila h3 + p { margin-top: .35rem; }
+.acciones-fila { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .5rem; }
+.acciones-fila .boton { padding: .6rem 1.1rem; font-size: 1rem; }
+.boton-morado { background: var(--morado); border-color: var(--morado); color: var(--blanco); }
+.boton-morado:hover { background: var(--morado-oscuro); border-color: var(--morado-oscuro); }
+.boton-linea { background: transparent; border-color: var(--morado); color: var(--morado); }
+.boton-linea:hover { background: var(--morado-claro); border-color: var(--morado); }
 
 /* Tecnologías */
-.franja { background: var(--petroleo); color: var(--blanco); }
+.franja { background: var(--morado); color: var(--blanco); }
 .areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(8.25rem, 100%), 1fr)); gap: 2.25rem 1.75rem; }
-.areas dt { margin-bottom: .75rem; padding-bottom: .75rem; border-bottom: 2px solid var(--ambar); font-weight: 650; }
-.areas dd { padding-block: .2rem; font-size: 1.15rem; color: var(--sobre-petroleo); }
+.areas dt { margin-bottom: .75rem; padding-bottom: .75rem; border-bottom: 2px solid var(--amarillo); font-weight: 650; }
+.areas dd { padding-block: .2rem; font-size: 1.15rem; color: var(--sobre-morado); }
 
 /* Trayectoria */
 .linea li { display: grid; gap: .4rem; padding-block: 1.5rem; border-top: 1px solid var(--linea); }
@@ -111,15 +121,15 @@ h3 { font-size: 1.25rem; font-weight: 650; }
 
 /* Certificados */
 #certificados { padding-top: 0; }
-.aviso { padding: 1.75rem; border: 2px dashed #8fabb1; }
+.aviso { padding: 1.75rem; border: 2px dashed #a48fcb; }
 .aviso p { max-width: 62ch; margin-top: .5rem; }
 
 /* Contacto */
-.pie { padding-block: clamp(3rem, 7vw, 5rem); background: var(--petroleo-oscuro); color: var(--sobre-petroleo); }
+.pie { padding-block: clamp(3rem, 7vw, 5rem); background: var(--morado-oscuro); color: var(--sobre-morado); }
 .pie h2 { color: var(--blanco); }
-.correo { display: inline-block; margin-block: 1.25rem 1.75rem; font-size: clamp(1.05rem, .7rem + 1.7vw, 1.75rem); font-weight: 600; color: var(--ambar); text-underline-offset: .25em; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+.correo { display: inline-block; margin-block: 1.25rem 1.75rem; font-size: clamp(1.05rem, .7rem + 1.7vw, 1.75rem); font-weight: 600; color: var(--amarillo); text-underline-offset: .25em; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
 .pie ul { display: flex; flex-wrap: wrap; gap: .75rem 1.75rem; margin-bottom: 1.75rem; }
-.pie li a:hover { color: var(--ambar); }
+.pie li a:hover { color: var(--amarillo); }
 
 @media (min-width: 52rem) {
   .barra { position: sticky; top: 0; z-index: 2; }
@@ -127,8 +137,10 @@ h3 { font-size: 1.25rem; font-weight: 650; }
   .portada-texto { align-self: center; padding: 4rem 3rem 4rem max(1.5rem, (100vw - 70rem) / 2); }
   .portada-foto { height: 100%; min-height: 0; position: relative; }
   .sobre-mi { display: grid; grid-template-columns: 17rem 1fr; gap: 2rem; }
-  .principal { grid-template-columns: 1.4fr 1fr; }
-  .fila { grid-template-columns: 1fr 13rem 9rem; gap: 2rem; align-items: baseline; }
-  .fila .enlace { justify-self: end; }
+  .fila { grid-template-columns: 1fr 10rem auto; gap: 2rem; align-items: center; }
+  .acciones-fila { margin-top: 0; }
   .linea li { grid-template-columns: 17rem 1fr; gap: 2rem; }
 }
+
+@media (min-width: 40rem) { .tarjetas { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 68rem) { .tarjetas { grid-template-columns: repeat(4, 1fr); } }

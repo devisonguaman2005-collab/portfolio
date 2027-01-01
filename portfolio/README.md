@@ -17,7 +17,7 @@ npm run build    # generar la versión final en dist/
 
 ## Agregar un certificado
 
-1. Si es un PDF o una imagen, guárdalo en `public/certificados/`.
+1. Guarda el PDF en `public/certificados/`.
 2. Agrega un bloque a la lista de `src/data/certificados.js`:
 
 ```js
@@ -25,7 +25,8 @@ npm run build    # generar la versión final en dist/
   titulo: 'Nombre del curso',
   emisor: 'Quién lo emitió',
   fecha: 'Marzo 2026',
-  url: '/certificados/mi-certificado.pdf', // o un enlace https://...
+  url: 'https://enlace-a-tu-certificado',       // botón "Ir al certificado"
+  archivo: '/certificados/MiCertificado.pdf',   // botón "Descargar certificado"
 },
 ```
 
